@@ -3,7 +3,7 @@ Nikita
 2.Tabelis on palgad. Leia valem, mis näitab kõige suuremat paika
 Tabelis on palgad. Valem, mis näitab kõige suuremat paika: =MAX(A1:A10)
 3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma
-
+Müüginumbritega. Valem, mis arvutab kõigi väärtuste kogusumma: =SUM(B1:B10)
 4.Lahtris A1 on arv. kirjuta valem mis näitab "Jah" kui arv on suurem kui 100 ja "Ei" kui 100 või väiksem
 
 5.Lahtris A1 on text "Exceli funktsioonid". Kirjuta valem, mis võtab sellest tekstist ainult sõna "Exceli"
