@@ -1,5 +1,5 @@
 1. Kirjuta oma nimi
-
+Nikita
 2.Tabelis on palgad. Leia valem, mis näitab kõige suuremat paika
 
 3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma
