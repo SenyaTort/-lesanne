@@ -4,6 +4,6 @@
 
 3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma. =SUM(A1:A10)
 
-4.Lahtris A1 on arv. kirjuta valem mis näitab "Jah" kui arv on suurem kui 100 ja "Ei" kui 100 või väiksem
+4.Lahtris A1 on arv. kirjuta valem mis näitab "Jah" kui arv on suurem kui 100 ja "Ei" kui 100 või väiksem. =IF(A1>100;"Jah";"Ei")
 
 5.Lahtris A1 on text "Exceli funktsioonid". Kirjuta valem, mis võtab sellest tekstist ainult sõna "Exceli"
