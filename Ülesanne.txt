@@ -1,6 +1,6 @@
 1. Kirjuta oma nimi. Timur
 
-2.Tabelis on palgad. Leia valem, mis näitab kõige suuremat paika
+2.Tabelis on palgad. Leia valem, mis näitab kõige suuremat paika. =MAX(A1:A10)
 
 3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma
 
