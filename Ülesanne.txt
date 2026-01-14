@@ -2,7 +2,7 @@
 
 2.Tabelis on palgad. Leia valem, mis näitab kõige suuremat paika. =MAX(A1:A10)
 
-3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma
+3.Sul on müüginumbritega. Kirjuta valem mis arvutab kõikide väärtuste kogusumma. =SUM(A1:A10)
 
 4.Lahtris A1 on arv. kirjuta valem mis näitab "Jah" kui arv on suurem kui 100 ja "Ei" kui 100 või väiksem
 
